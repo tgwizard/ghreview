@@ -24,7 +24,7 @@
   "devDependencies": {
     "@types/node": "22.19.17",
     "@types/sanitize-html": "2.16.1",
-    "esbuild": "0.28.0",
+    "esbuild": "0.28.1",
     "highlight.js": "11.11.1",
     "marked": "18.0.2",
     "open": "10.2.0",
